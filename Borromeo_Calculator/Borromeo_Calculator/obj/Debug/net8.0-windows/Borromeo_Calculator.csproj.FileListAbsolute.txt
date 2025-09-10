@@ -1,0 +1,17 @@
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\bin\Debug\net8.0-windows\Borromeo_Calculator.exe
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\bin\Debug\net8.0-windows\Borromeo_Calculator.deps.json
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\bin\Debug\net8.0-windows\Borromeo_Calculator.runtimeconfig.json
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\bin\Debug\net8.0-windows\Borromeo_Calculator.dll
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\bin\Debug\net8.0-windows\Borromeo_Calculator.pdb
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.Calculator.resources
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.csproj.GenerateResource.cache
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.AssemblyInfoInputs.cache
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.AssemblyInfo.cs
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.sourcelink.json
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.dll
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\refint\Borromeo_Calculator.dll
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.pdb
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\Borromeo_Calculator.genruntimeconfig.cache
+C:\Users\Lorine\source\repos\CalculatorApp_Borromeo\Borromeo_Calculator\Borromeo_Calculator\obj\Debug\net8.0-windows\ref\Borromeo_Calculator.dll
